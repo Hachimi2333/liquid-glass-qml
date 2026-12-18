@@ -1,0 +1,43 @@
+Liquid Glass QML (liquid-glass-qml)
+Copyright (c) 2026 Hachimi2333 — MIT License
+
+This repository is a native C++ / Qt 6 Quick (QML) port of:
+
+  Liquid Glass UI (https://github.com/bilalgursen/liquid-glass)
+  Copyright (c) 2026 Bilal Abdullah Gürşen — MIT License
+
+Upstream sub-component attributions preserved from bilalgursen/liquid-glass:
+
+  1. Distortion Waves (glass-wave-model / glass-wave-renderer):
+     Copyright (c) 2026 Jakub Antalik (https://github.com/Jakubantalik/Libraries.dev) — MIT License
+
+  2. Glass-HQ Liquid Glass 0.0.2 (LIGHT, PULL, MENU spring fits & physics):
+     Copyright (c) Glass HQ (https://github.com/Glass-HQ/liquid-glass) — MIT License
+
+  3. Liquid Glass Studio (SDF smooth-union cohesion):
+     Copyright (c) iyinchao (https://github.com/iyinchao/liquid-glass-studio) — MIT License
+
+  4. Glisse (bezel optics, card dark tint & saturation):
+     Copyright (c) 0kzh (https://github.com/0kzh/glisse) — MIT License
+
+  5. Additional motion & design references cited by upstream:
+     - Transitions.dev Spinning Counter (Jakub Antalik)
+     - Arc UI Carousel & Date Reel
+     - Chánh Đại Apple Accordion & Carousel dots (MIT)
+     - glimm page gather & theme sweep demos (Noman Ijaz, MIT)
+     - Lué Studio contact form shake/error timings
+     - Skiper UI progressive blur
+
+The demo wordmark is adapted from LOGO_NAME and LOGO_MARK in
+bilalgursen/liquid-glass, src/site/chrome.tsx. The MIT license text in
+LICENSE also applies to that work with the upstream copyright above.
+
+The demo embeds these fonts under the SIL Open Font License 1.1.
+
+  Cal Sans, Copyright 2021 The Cal Sans Project Authors
+  https://github.com/google/fonts/tree/main/ofl/calsans
+  License in demo/fonts/CalSans-OFL.txt
+
+  Geist, Copyright 2024 The Geist Project Authors
+  https://github.com/google/fonts/tree/main/ofl/geist
+  License in demo/fonts/Geist-OFL.txt

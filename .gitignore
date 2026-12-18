@@ -1,0 +1,14 @@
+upstream/
+build/
+out/
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+*.user
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.dll
+*.lib
